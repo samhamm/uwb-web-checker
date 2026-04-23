@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+    <title>UWBOK</title>
+  </head>
+<body>
+  <h1>UWB Website Checker</h1>
+    <p>This extension runs automatically on page load and outputs the errors it finds into the JavaScript console.</p>
+    <p>In most cases, the offending link is also highlighted on the page in a colored box to make it easy to find. The console message indicates the specific color.</p>
+    <p>Curently, this extension checks for the following:</p>
+    <ul>
+      <li>Empty anchors left over from in-page or deeplinking in Kentico. These are frequently on headings, and the fix is to delete/re-add the heading and then set up the anchor properly in the right-hand sidebar for Block.</li>
+      <li>Links that are in ALL CAPS; no one like being yelled at. Note that there is an ongoing whitelist of words like FAQ and CACES that this test will ignore.</li>
+      <li>Links that have angle brackets >> in them. They need to go away. People nowadays understand how the internet works.</li>
+      <li>Links that have leading or trailing spaces. This is a hazard of working in WYSIWYG editors and careless text selection when inserting a link.</li>
+      <li>Links whose target contains a space. This is OK if the link is to a .doc or .pdf with a space, but it is not OK if the link is to an ID such as "#Student Resources" that really should be set up as "#student-resources".</li>
+    </ul>
+    <p>This extension was developed by <a href="mailto:samhamm@gmail.com?subject=UWB Website Checker">Sam Hamm</a>. Please let him know of any questions or suggestions, including new whitelisted all-caps link values.</p>
+  <script src="index.js"></script>
+</body>
+</html>

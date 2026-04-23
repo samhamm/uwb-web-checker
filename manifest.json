@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "UWB Website Checker - site checker for UW-Bothell developed by Sam Hamm",
+    "description": "0.2 is first distributed version; replaces 0.1 which was first proptype to check for issues in links",
+    "version": "0.2",
+    "icons": {
+        "16": "img/crow-16-293946.png",
+        "24": "img/crow-24-293946.png",
+        "32": "img/crow-32-293946.png",
+        "48": "img/crow-48-293946.png"
+    },
+    "action": {
+      "default_popup": "popup.html"
+    },
+    "content_scripts": [
+        {
+          "matches": ["https://*.uwb.edu/*"],
+          "js": ["index.js"]
+        }
+    ],
+    "host_permissions": [
+      "https://developer.chrome.com/*"
+    ],
+    "permissions": [
+      "activeTab", "scripting"
+    ]
+  }

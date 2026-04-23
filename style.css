@@ -1,0 +1,13 @@
+body {
+    font-family: 'Arial', 'sans-serif';
+    background-color: #e8e3d3;
+    width: 300px;
+}
+
+h1 {
+    color: #4b2e83;
+}
+
+li {
+    padding-bottom: 8px;
+}
